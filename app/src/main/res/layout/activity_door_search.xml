@@ -1,2 +1,140 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="18dp" android:background="@color/white"><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/door_search_title" android:textSize="22sp" android:textStyle="bold" android:textColor="@color/security_navy"/><EditText android:id="@+id/etDoorSearch" android:layout_width="match_parent" android:layout_height="52dp" android:hint="@string/search_door_hint"/><ListView android:id="@+id/doorList" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/><Button android:id="@+id/btnDoorSearchBack" android:layout_width="match_parent" android:layout_height="48dp" android:text="@string/nav_home"/></LinearLayout>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/guardian_background"
+    android:orientation="vertical">
+
+    <!-- CABECERA -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="88dp"
+        android:background="@color/white"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp">
+
+        <ImageView
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:contentDescription="@string/app_name"
+            android:src="@drawable/logo_guardianapp" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="GuardianApp"
+                android:textColor="@color/guardian_text"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Búsqueda de dispositivos"
+                android:textColor="@color/guardian_secondary"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- CONTENIDO -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <!-- TITULO -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/door_search_title"
+            android:textColor="@color/guardian_text"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="18dp"
+            android:text="Busca y selecciona la puerta o dispositivo que deseas supervisar."
+            android:textColor="@color/guardian_secondary"
+            android:textSize="14sp" />
+
+        <!-- BUSCADOR -->
+
+        <EditText
+            android:id="@+id/etDoorSearch"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_input_clean"
+            android:drawableStart="@drawable/ic_nav_search"
+            android:drawablePadding="10dp"
+            android:hint="@string/search_door_hint"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:textColor="@color/guardian_text"
+            android:textColorHint="@color/guardian_secondary"
+            android:textSize="14sp" />
+
+        <!-- LISTA -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_card_clean"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="Dispositivos disponibles"
+                android:textColor="@color/guardian_text"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <ListView
+                android:id="@+id/doorList"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:dividerHeight="1dp" />
+
+        </LinearLayout>
+
+        <!-- BOTÓN -->
+
+        <Button
+            android:id="@+id/btnDoorSearchBack"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_btn_secondary"
+            android:text="@string/nav_home"
+            android:textAllCaps="false"
+            android:textColor="@color/guardian_text"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</LinearLayout>
