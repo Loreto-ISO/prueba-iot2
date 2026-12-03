@@ -1,7 +1,27 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color><color name="white">#FFFFFFFF</color>
-    <color name="security_navy">#12355B</color><color name="guardian_blue">#1D5D9B</color><color name="guardian_blue_light">#2F80ED</color>
-    <color name="guardian_background">#F4F7FA</color><color name="guardian_text">#17212B</color><color name="guardian_secondary">#5B6770</color>
-    <color name="guardian_safe">#198754</color><color name="guardian_warning">#D98E04</color><color name="guardian_critical">#C62828</color><color name="guardian_border">#D9E1E8</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Identidad Guardian -->
+    <color name="guardian_primary">#274C5E</color>
+    <color name="guardian_primary_dark">#1D3B48</color>
+    <color name="guardian_accent">#46B3C6</color>
+
+    <!-- Fondos -->
+    <color name="guardian_background">#F7F8FA</color>
+    <color name="guardian_card">#FFFFFF</color>
+
+    <!-- Texto -->
+    <color name="guardian_text">#24313B</color>
+    <color name="guardian_secondary">#6B7280</color>
+
+    <!-- Estados -->
+    <color name="guardian_safe">#4E8D68</color>
+    <color name="guardian_warning">#C58E3B</color>
+    <color name="guardian_critical">#BA5A5A</color>
+
+    <!-- Bordes -->
+    <color name="guardian_border">#E5E7EB</color>
+
 </resources>
