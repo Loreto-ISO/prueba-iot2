@@ -26,7 +26,7 @@
             android:layout_marginBottom="4dp"
             android:letterSpacing="0.12"
             android:text="GUARDIANAPP"
-            android:textColor="#0284C7"
+            android:textColor="@color/guardian_primary"
             android:textSize="12sp"
             android:textStyle="bold" />
 
@@ -34,7 +34,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginBottom="6dp"
-            android:text="Crear Cuenta Segura"
+            android:text="Crear cuenta"
             android:textColor="#0F172A"
             android:textSize="24sp"
             android:textStyle="bold" />
@@ -44,7 +44,7 @@
             android:layout_height="wrap_content"
             android:layout_marginBottom="22dp"
             android:gravity="center"
-            android:text="Registra un responsable autorizado para monitorear el hogar"
+            android:text="CRegistra un cuidador autorizado para recibir alertas del sistema."
             android:textColor="#64748B"
             android:textSize="14sp" />
 
@@ -52,7 +52,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="@drawable/bg_card_clean"
-            android:elevation="4dp"
+            android:elevation="1dp"
             android:orientation="vertical"
             android:padding="22dp">
 

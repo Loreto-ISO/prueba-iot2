@@ -1,24 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.GuardianApp"
-        parent="Theme.AppCompat.Light.NoActionBar">
-
-        <item name="colorPrimary">@color/guardian_primary</item>
-
-        <item name="colorPrimaryDark">
-            @color/guardian_primary_dark
-        </item>
-
-        <item name="colorAccent">
-            @color/guardian_accent
-        </item>
-
-        <item name="android:windowBackground">
-            @color/guardian_background
-        </item>
-
-        <item name="android:statusBarColor">
-            @color/white
-        </item>
-
-    </style></resources>
+    <style name="Theme.GuardianApp" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/guardian_blue</item><item name="colorPrimaryDark">@color/security_navy</item><item name="colorAccent">@color/guardian_blue_light</item><item name="android:fontFamily">sans</item><item name="android:windowLightStatusBar">true</item><item name="android:statusBarColor">@color/white</item><item name="android:navigationBarColor">@color/white</item><item name="android:windowBackground">@color/white</item>
+    </style>
+    <style name="Base.Theme.MyApplication" parent="Theme.GuardianApp"/><style name="Theme.MyApplication" parent="Base.Theme.MyApplication"/>
+</resources>
