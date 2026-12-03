@@ -1,2 +1,190 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="18dp" android:background="@color/guardian_background"><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="GUARDIANAPP" android:textColor="@color/security_navy" android:textSize="23sp" android:textStyle="bold"/><TextView android:id="@+id/tvBluetoothConnectionState" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Estado Bluetooth: DISCONNECTED" android:textSize="17sp" android:layout_marginTop="12dp"/><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Dispositivos emparejados. Selecciona HC-05." android:layout_marginTop="10dp"/><ListView android:id="@+id/lvPairedBluetoothDevices" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:choiceMode="singleChoice"/><Button android:id="@+id/btnBluetoothConnect" android:layout_width="match_parent" android:layout_height="52dp" android:text="Conectar" android:textColor="@color/white" android:backgroundTint="@color/guardian_blue"/><Button android:id="@+id/btnBluetoothDisconnect" android:layout_width="match_parent" android:layout_height="48dp" android:text="Desconectar"/><TextView android:id="@+id/tvBluetoothMessages" android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone" android:padding="10dp" android:textColor="@color/guardian_critical"/></LinearLayout>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/guardian_background"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- LOGO -->
+
+            <ImageView
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="10dp"
+                android:src="@drawable/logo_guardianapp"
+                android:contentDescription="@string/app_name" />
+
+            <!-- TITULO -->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="12dp"
+                android:text="Conexión Bluetooth"
+                android:textColor="@color/guardian_text"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <!-- SUBTITULO -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="20dp"
+                android:gravity="center"
+                android:text="Conecta GuardianApp con el módulo HC-05 del sistema de monitoreo."
+                android:textColor="@color/guardian_secondary"
+                android:textSize="14sp" />
+
+            <!-- ESTADO -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card_clean"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Estado de conexión"
+                    android:textColor="@color/guardian_text"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvBluetoothConnectionState"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="Estado Bluetooth: DISCONNECTED"
+                    android:textColor="@color/guardian_secondary"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <!-- DISPOSITIVOS -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_card_clean"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Dispositivos disponibles"
+                    android:textColor="@color/guardian_text"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="14dp"
+                    android:text="Selecciona el dispositivo HC-05 para establecer la conexión."
+                    android:textColor="@color/guardian_secondary"
+                    android:textSize="13sp" />
+
+                <ListView
+                    android:id="@+id/lvPairedBluetoothDevices"
+                    android:layout_width="match_parent"
+                    android:layout_height="220dp"
+                    android:choiceMode="singleChoice"
+                    android:dividerHeight="1dp" />
+
+            </LinearLayout>
+
+            <!-- ACCIONES -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:background="@drawable/bg_card_clean"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Acciones"
+                    android:textColor="@color/guardian_text"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/btnBluetoothConnect"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="14dp"
+                    android:background="@drawable/bg_btn_primary"
+                    android:text="Conectar"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/btnBluetoothDisconnect"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/bg_btn_danger"
+                    android:text="Desconectar"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <!-- MENSAJES -->
+
+            <TextView
+                android:id="@+id/tvBluetoothMessages"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_card_clean"
+                android:padding="14dp"
+                android:textColor="@color/guardian_critical"
+                android:textSize="13sp"
+                android:visibility="gone" />
+
+            <!-- INFO -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="10dp"
+                android:gravity="center"
+                android:text="HC-05 • Bluetooth Classic • Sistema GuardianApp"
+                android:textColor="@color/guardian_secondary"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

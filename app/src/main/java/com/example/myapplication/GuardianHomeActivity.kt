@@ -17,7 +17,7 @@ private data class DoorUiState(
     val cardBackground: Int,
     val icon: Int,
     val iconDescription: Int,
-    val statusTextSizeSp: Float = 36f
+    val statusTextSizeSp: Float = 30f
 )
 
 abstract class GuardianHomeActivity : AppCompatActivity(), (GuardianSessionRepository.Snapshot) -> Unit {
